@@ -1,0 +1,189 @@
+{
+  "bio": "Quantum software engineer with a PhD in quantum information and 5+ years across superconducting-qubit control, compilation and calibration. I build the software that turns noisy hardware into reliable, benchmarked systems.",
+  "skills": [
+    "Python",
+    "Rust",
+    "C++",
+    "Julia",
+    "Bash",
+    "Qiskit",
+    "Qiskit Pulse",
+    "Cirq",
+    "PennyLane",
+    "OpenQASM 3",
+    "superconducting transmon qubits",
+    "dilution refrigerators",
+    "Zurich Instruments QCCS",
+    "QICK",
+    "RF/microwave electronics",
+    "JAX",
+    "PyTorch",
+    "NumPy/SciPy",
+    "QuTiP",
+    "Docker",
+    "Kubernetes",
+    "GitHub Actions",
+    "AWS",
+    "Terraform"
+  ],
+  "workExperiences": [
+    {
+      "company": "Qubitra Systems Pte. Ltd.",
+      "jobTitle": "Senior Quantum Software Engineer",
+      "jobDescription": [
+        "Lead a 5-person team building the calibration and compilation stack for a 64-qubit superconducting processor.",
+        "Designed a noise-aware transpiler that reduced two-qubit gate count by 23% on benchmark circuits and raised mean circuit fidelity from 0.71 to 0.79.",
+        "Automated nightly qubit calibration (frequency, readout, DRAG) on Kubernetes, cutting full-chip calibration time from 6 hours to 55 minutes.",
+        "Own the internal benchmarking dashboard (RB, QV, cross-entropy) used in weekly hardware reviews."
+      ],
+      "engagementType": "",
+      "workMode": "Hybrid",
+      "startDate": "2024-03",
+      "endDate": null
+    },
+    {
+      "company": "Helix Photonics GmbH",
+      "jobTitle": "Quantum Research Engineer",
+      "jobDescription": [
+        "Prototyped photonic cluster-state generation routines in Python and Rust; validated against a QuTiP simulator.",
+        "Contributed to a patent application on time-multiplexed entanglement distribution."
+      ],
+      "engagementType": "Fixed-term",
+      "workMode": "On-site",
+      "startDate": "2023-08",
+      "endDate": "2024-02"
+    },
+    {
+      "company": "Indian Institute of Science",
+      "jobTitle": "Graduate Research Assistant, Quantum Technology Lab",
+      "jobDescription": [
+        "Developed pulse-level control protocols for transmon qubits; achieved 99.92% single-qubit gate fidelity on in-house devices.",
+        "Co-supervised 4 MSc students; maintained the lab's shared measurement software."
+      ],
+      "engagementType": "",
+      "workMode": "",
+      "startDate": "2018-08",
+      "endDate": "2023-06"
+    },
+    {
+      "company": "IBM Research India",
+      "jobTitle": "Quantum Research Intern",
+      "jobDescription": [
+        "Implemented error-mitigation experiments (ZNE, PEC) on IBM Quantum hardware; results contributed to a joint workshop paper."
+      ],
+      "engagementType": "Internship",
+      "workMode": "",
+      "startDate": "2021-05",
+      "endDate": "2021-08"
+    }
+  ],
+  "projects": [
+    {
+      "name": "qpulse-calibrate",
+      "role": "Creator and maintainer",
+      "description": "Open-source toolkit for automated pulse calibration of superconducting qubits; 1.2k GitHub stars and used by 6 research labs.",
+      "startDate": "2022-01",
+      "endDate": null,
+      "url": "github.com/pr-iyer/qpulse-calibrate",
+      "toolsAndSkills": [
+        "Python",
+        "Qiskit Pulse",
+        "JAX"
+      ],
+      "team": [
+        "12 community contributors"
+      ]
+    },
+    {
+      "name": "Noise-Aware Transpiler (internal)",
+      "role": "Tech lead",
+      "description": "Qubitra's production compiler pass pipeline that routes and optimises circuits using live device-calibration data.",
+      "startDate": "2024-06",
+      "endDate": null,
+      "url": "",
+      "toolsAndSkills": [
+        "Rust",
+        "Python",
+        "OpenQASM 3"
+      ],
+      "team": [
+        "Kenji Watanabe",
+        "Aisha Rahman",
+        "L. Tan"
+      ]
+    },
+    {
+      "name": "QBench",
+      "role": "Co-author",
+      "description": "Benchmark suite for variational quantum algorithms on noisy simulators.",
+      "startDate": "2021",
+      "endDate": "2022",
+      "url": "",
+      "toolsAndSkills": [
+        "Python",
+        "Cirq",
+        "PennyLane"
+      ],
+      "team": [
+        "Dr. S. Mukherjee (PI)"
+      ]
+    }
+  ],
+  "educationalRecords": [
+    {
+      "qualificationType": "PhD",
+      "field": "Physics (Quantum Information and Computation)",
+      "institution": "Indian Institute of Science",
+      "institutionLocation": "Bengaluru, India",
+      "startDate": "2018-08",
+      "endDate": "2023-06"
+    },
+    {
+      "qualificationType": "MSc",
+      "field": "Physics",
+      "institution": "Indian Institute of Technology Madras",
+      "institutionLocation": "Chennai, India",
+      "startDate": "2016",
+      "endDate": "2018"
+    },
+    {
+      "qualificationType": "BSc (Hons)",
+      "field": "Physics",
+      "institution": "St. Stephen's College, University of Delhi",
+      "institutionLocation": "New Delhi, India",
+      "startDate": "2013",
+      "endDate": "2016"
+    }
+  ],
+  "credentials": [
+    {
+      "name": "IBM Certified Associate Developer – Quantum Computation using Qiskit",
+      "issuer": "IBM",
+      "credentialId": "IBM-QDC-2208841",
+      "issueDate": "2022-11",
+      "expiryDate": null
+    },
+    {
+      "name": "AWS Certified Solutions Architect – Associate",
+      "issuer": "Amazon Web Services",
+      "credentialId": "AWS-SAA-C03-9F2K41",
+      "issueDate": "2025-04",
+      "expiryDate": "2028-04"
+    },
+    {
+      "name": "Certified Kubernetes Application Developer (CKAD)",
+      "issuer": "The Linux Foundation",
+      "credentialId": "",
+      "issueDate": "2024",
+      "expiryDate": null
+    }
+  ],
+  "socials": {
+    "linkedIn": "https://www.linkedin.com/in/priyanka-raghunathan-iyer",
+    "github": "https://github.com/pr-iyer",
+    "dribbble": "",
+    "instagram": "",
+    "behance": "",
+    "other": "https://priyanka-iyer.example.dev"
+  }
+}

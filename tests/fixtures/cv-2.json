@@ -1,0 +1,181 @@
+{
+  "bio": "",
+  "skills": [
+    "Hydrological modelling",
+    "Groundwater recharge",
+    "Rainfall variability and extremes",
+    "Remote sensing of precipitation",
+    "Water resources management",
+    "Climate adaptation",
+    "R",
+    "Python",
+    "MODFLOW 6",
+    "SWAT",
+    "ArcGIS Pro",
+    "QGIS",
+    "Google Earth Engine",
+    "PostgreSQL",
+    "LaTeX",
+    "Git"
+  ],
+  "workExperiences": [
+    {
+      "company": "University of Gothenburg",
+      "jobTitle": "Postdoctoral Researcher",
+      "jobDescription": [
+        "Department of Earth Sciences; hydrological modelling of groundwater recharge under climate extremes (PI of RAINWISE from 2024).",
+        "Lead a research group of 2 PhD students and 1 research assistant; responsible for the Hydrology II course.",
+        "Developed a Python/R workflow for gauge-satellite rainfall merging, now used by 4 partner institutes."
+      ],
+      "engagementType": "Fixed-term",
+      "workMode": "Hybrid",
+      "startDate": "2021-09",
+      "endDate": null
+    },
+    {
+      "company": "University of Nairobi",
+      "jobTitle": "Lecturer in Hydrology",
+      "jobDescription": [
+        "Taught undergraduate Surface Water Hydrology and Field Methods; supervised 9 BSc final-year projects.",
+        "Coordinated departmental field campaigns in the Aberdare and Mt Kenya catchments."
+      ],
+      "engagementType": "Full-time",
+      "workMode": "",
+      "startDate": "2020-01",
+      "endDate": "2021-08"
+    },
+    {
+      "company": "Wageningen University & Research",
+      "jobTitle": "Doctoral Researcher",
+      "jobDescription": [
+        "Employed PhD position (1.0 FTE) within the Hydrology and Quantitative Water Management group; thesis on rainfall variability and baseflow in tropical highlands."
+      ],
+      "engagementType": "Full-time",
+      "workMode": "",
+      "startDate": "2015-09",
+      "endDate": "2019-12"
+    },
+    {
+      "company": "Aquaterra Consulting Ltd",
+      "jobTitle": "Hydrologist",
+      "jobDescription": [
+        "Water resource assessments and borehole siting for NGO and county-government clients.",
+        "Managed field teams of up to 6 technicians; produced hydrogeological reports for 11 projects."
+      ],
+      "engagementType": "Full-time",
+      "workMode": "On-site",
+      "startDate": "2014-06",
+      "endDate": "2015-08"
+    },
+    {
+      "company": "University of Nairobi",
+      "jobTitle": "Teaching Assistant (part-time)",
+      "jobDescription": [
+        "Ran practical sessions in Environmental Physics and Introductory GIS while completing BSc."
+      ],
+      "engagementType": "Part-time",
+      "workMode": "",
+      "startDate": "2010",
+      "endDate": "2012"
+    }
+  ],
+  "projects": [
+    {
+      "name": "RAINWISE: Rainfall extremes and groundwater recharge in East African highlands",
+      "role": "Principal Investigator",
+      "description": "Swedish Research Council (VR) Starting Grant, SEK 4.2M. Combines in-situ monitoring, satellite rainfall and distributed hydrological models to quantify recharge response to extremes.",
+      "startDate": "2024",
+      "endDate": "2027",
+      "url": "rainwise-project.example.org",
+      "toolsAndSkills": [
+        "R",
+        "Python",
+        "MODFLOW 6",
+        "ArcGIS Pro",
+        "Google Earth Engine"
+      ],
+      "team": [
+        "Dr J. Lindqvist (University of Gothenburg)",
+        "Dr K. Osei (University of Ghana)",
+        "M. Abdi (PhD student)"
+      ]
+    },
+    {
+      "name": "East African Highlands Groundwater Observatory",
+      "role": "Co-Investigator",
+      "description": "Formas-funded network of 38 monitoring wells across Kenya and Ethiopia; I led data quality control and the open data portal.",
+      "startDate": "2020",
+      "endDate": "2023",
+      "url": "",
+      "toolsAndSkills": ["Python", "PostgreSQL", "QGIS"],
+      "team": ["Prof. A. Okeyo (PI)", "Dr T. Bekele", "L. Wambui"]
+    },
+    {
+      "name": "KenyaGauge open rainfall dataset",
+      "role": "Creator and maintainer",
+      "description": "Open-source, quality-controlled daily rainfall dataset for 412 Kenyan stations (1960–2020) with reproducible cleaning scripts.",
+      "startDate": "2018",
+      "endDate": null,
+      "url": "github.com/wkamau-e/kenyagauge",
+      "toolsAndSkills": ["R", "Python", "Git"],
+      "team": []
+    }
+  ],
+  "educationalRecords": [
+    {
+      "qualificationType": "PhD",
+      "field": "Hydrology",
+      "institution": "Wageningen University & Research",
+      "institutionLocation": "Wageningen, Netherlands",
+      "startDate": "2015",
+      "endDate": "2019"
+    },
+    {
+      "qualificationType": "MSc",
+      "field": "Water Resources Management",
+      "institution": "IHE Delft Institute for Water Education",
+      "institutionLocation": "Delft, Netherlands",
+      "startDate": "2012",
+      "endDate": "2014"
+    },
+    {
+      "qualificationType": "BSc",
+      "field": "Environmental Science",
+      "institution": "University of Nairobi",
+      "institutionLocation": "Nairobi, Kenya",
+      "startDate": "2008",
+      "endDate": "2012"
+    }
+  ],
+  "credentials": [
+    {
+      "name": "ESRI Technical Certification: ArcGIS Desktop Associate",
+      "issuer": "Esri",
+      "credentialId": "ESRI-A-0942817",
+      "issueDate": "2017-03",
+      "expiryDate": null
+    },
+    {
+      "name": "Pedagogical Training for Higher Education (7.5 ECTS)",
+      "issuer": "University of Gothenburg",
+      "credentialId": "",
+      "issueDate": "2022",
+      "expiryDate": null
+    },
+    {
+      "name": "Wilderness First Aid (fieldwork)",
+      "issuer": "Kenya Red Cross Society",
+      "credentialId": "KRCS-WFA-30918",
+      "issueDate": "2025-02-14",
+      "expiryDate": "2028-02-13"
+    }
+  ],
+  "socials": {
+    "linkedIn": "https://www.linkedin.com/in/wanjiru-kamau-eriksson",
+    "github": "github.com/wkamau-e",
+    "dribbble": "",
+    "instagram": "",
+    "behance": "",
+    "other": "scholar.google.com/citations?user=AbC123xYz"
+  }
+}

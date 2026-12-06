@@ -1,0 +1,181 @@
+{
+  "bio": "",
+  "skills": [
+    "Main engine overhaul (MAN B&W MC/ME, Wartsila RT-flex)",
+    "Auxiliary engines and generators",
+    "Boiler and incinerator operation",
+    "Purifier and fuel treatment systems",
+    "Planned maintenance and spare parts control",
+    "Dry-dock supervision",
+    "MARPOL Annex I and VI compliance",
+    "Bunkering operations",
+    "Engine room team leadership",
+    "MS Office",
+    "AMOS Maintenance System",
+    "Spectec",
+    "Danaos"
+  ],
+  "workExperiences": [
+    {
+      "company": "Orion Maritime Services Inc.",
+      "jobTitle": "Assistant Technical Superintendent",
+      "jobDescription": [
+        "Monitored planned maintenance and class survey schedules for a fleet of 9 bulk carriers and tankers.",
+        "Reviewed dry-dock specifications and vendor quotations; supported two dry-dock projects with combined repair cost of USD 2.1M.",
+        "Analysed fleet fuel-consumption reports and recommended performance improvements."
+      ],
+      "engagementType": "Full-time",
+      "workMode": "On-site",
+      "startDate": "2025-01",
+      "endDate": "2026-02"
+    },
+    {
+      "company": "Orion Maritime Services Inc.",
+      "jobTitle": "Second Engineer",
+      "jobDescription": "Vessel: MV Aegean Pioneer | Type: Bulk Carrier, 82,000 DWT | Main Engine: MAN B&W 6S60MC-C",
+      "engagementType": "",
+      "workMode": "",
+      "startDate": "2026-03-12",
+      "endDate": null
+    },
+    {
+      "company": "Orion Maritime Svcs. Inc.",
+      "jobTitle": "Second Engineer",
+      "jobDescription": "Vessel: MV Nordic Alba | Type: Chemical Tanker, 37,000 DWT | Main Engine: Wartsila 6RT-flex50",
+      "engagementType": "",
+      "workMode": "",
+      "startDate": "2024-06-05",
+      "endDate": "2024-12-02"
+    },
+    {
+      "company": "Orion Maritime Services Inc.",
+      "jobTitle": "Second Engineer",
+      "jobDescription": "Vessel: MV Cape Merida | Type: Bulk Carrier, 76,500 DWT | Main Engine: MAN B&W 6S60MC",
+      "engagementType": "",
+      "workMode": "",
+      "startDate": "2022-08-22",
+      "endDate": "2023-03-15"
+    },
+    {
+      "company": "Orion Maritime Services Inc.",
+      "jobTitle": "Third Engineer",
+      "jobDescription": "Vessel: MV Cape Merida | Type: Bulk Carrier, 76,500 DWT | Main Engine: MAN B&W 6S60MC",
+      "engagementType": "",
+      "workMode": "",
+      "startDate": "2019-06-03",
+      "endDate": "2020-01-10"
+    },
+    {
+      "company": "Harbourlight Crewing Corp.",
+      "jobTitle": "Third Engineer",
+      "jobDescription": "Vessel: MV Seastar Dolphin | Type: Container Ship, 4,250 TEU | Main Engine: Sulzer 7RTA84T",
+      "engagementType": "",
+      "workMode": "",
+      "startDate": "2016-10",
+      "endDate": "2017-06"
+    },
+    {
+      "company": "Harbourlight Crewing Corp.",
+      "jobTitle": "Fourth Engineer",
+      "jobDescription": "Vessel: MV Seastar Dolphin | Type: Container Ship, 4,250 TEU | Main Engine: Sulzer 7RTA84T",
+      "engagementType": "",
+      "workMode": "",
+      "startDate": "2013-01",
+      "endDate": "2013-11"
+    },
+    {
+      "company": "Pacific Ocean Shipping Co.",
+      "jobTitle": "Engine Cadet",
+      "jobDescription": "Vessel: MV Pacific Voyager | Type: General Cargo, 18,000 DWT | Main Engine: Hyundai-B&W 6L60MC",
+      "engagementType": "",
+      "workMode": "",
+      "startDate": "2010-08",
+      "endDate": "2011-08"
+    }
+  ],
+  "projects": [],
+  "educationalRecords": [
+    {
+      "qualificationType": "BSMarE",
+      "field": "Marine Engineering",
+      "institution": "John B. Lacson Foundation Maritime University",
+      "institutionLocation": "Iloilo City, Philippines",
+      "startDate": "2006-06",
+      "endDate": "2010-03"
+    },
+    {
+      "qualificationType": "High School",
+      "field": "",
+      "institution": "Mabolo National High School",
+      "institutionLocation": "Cebu City, Philippines",
+      "startDate": "2002",
+      "endDate": "2006"
+    }
+  ],
+  "credentials": [
+    {
+      "name": "Certificate of Competency - Engineer Officer, Management Level (STCW III/2)",
+      "issuer": "Maritime Industry Authority (MARINA)",
+      "credentialId": "EOCM-2022-004418",
+      "issueDate": "2022-02-11",
+      "expiryDate": "2027-02-10"
+    },
+    {
+      "name": "Basic Safety Training (STCW A-VI/1)",
+      "issuer": "Cebu Maritime Training Center",
+      "credentialId": "BST-22-10873",
+      "issueDate": "2022-08-04",
+      "expiryDate": "2027-08-03"
+    },
+    {
+      "name": "Advanced Fire Fighting (STCW A-VI/3)",
+      "issuer": "Cebu Maritime Training Center",
+      "credentialId": "AFF-22-05521",
+      "issueDate": "2022-08-09",
+      "expiryDate": "2027-08-08"
+    },
+    {
+      "name": "Medical First Aid (STCW A-VI/4-1)",
+      "issuer": "Cebu Maritime Training Center",
+      "credentialId": "MFA-22-01190",
+      "issueDate": "2022-08-11",
+      "expiryDate": "2027-08-10"
+    },
+    {
+      "name": "Engine Room Resource Management (ERM)",
+      "issuer": "Visayas Maritime Academy",
+      "credentialId": "ERM-19-0332",
+      "issueDate": "2019-05-14",
+      "expiryDate": null
+    },
+    {
+      "name": "High Voltage Safety and Switchgear - Management Level",
+      "issuer": "Maritime Skills Center Inc.",
+      "credentialId": "HV-M-21-0067",
+      "issueDate": "2021-04-20",
+      "expiryDate": null
+    },
+    {
+      "name": "Ship Security Officer (SSO)",
+      "issuer": "Visayas Maritime Academy",
+      "credentialId": "SSO-17-2210",
+      "issueDate": "2017-03",
+      "expiryDate": null
+    },
+    {
+      "name": "Pre-Employment Medical Examination (PEME) - Fit for Sea Service",
+      "issuer": "St. Camillus Medical Clinic, Cebu",
+      "credentialId": "PEME-26-3382",
+      "issueDate": "2026-02-05",
+      "expiryDate": "2028-02-04"
+    }
+  ],
+  "socials": {
+    "linkedIn": "",
+    "github": "",
+    "dribbble": "",
+    "instagram": "",
+    "behance": "",
+    "other": ""
+  }
+}

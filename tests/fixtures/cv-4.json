@@ -1,0 +1,167 @@
+{
+  "bio": "Product designer with 8+ years of experience shipping web and mobile products in healthtech, fintech and B2B SaaS. I combine research, interaction design and front-end fluency to turn ambiguous problems into accessible, measurable experiences, and I enjoy building and maintaining design systems that scale across teams.",
+  "skills": [
+    "Interaction design",
+    "Design systems",
+    "User research",
+    "Usability testing",
+    "Information architecture",
+    "Prototyping",
+    "Accessibility (WCAG 2.2)",
+    "Figma",
+    "FigJam",
+    "Framer",
+    "Maze",
+    "Miro",
+    "Adobe Creative Cloud",
+    "Notion",
+    "Jira",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "basic React"
+  ],
+  "workExperiences": [
+    {
+      "company": "Lumen Health Inc.",
+      "jobTitle": "Senior Product Designer",
+      "jobDescription": [
+        "Lead design for the patient-facing mobile app (1.2M MAU) across a squad of 1 PM, 6 engineers and 1 researcher.",
+        "Redesigned appointment booking, lifting completion rate from 61% to 79% and cutting support tickets by 23%.",
+        "Co-created the Lumen design system (180+ components) and introduced accessibility audits into the release checklist.",
+        "Mentor 3 designers; run bi-weekly design critique across the 9-person design team."
+      ],
+      "engagementType": "Full-time",
+      "workMode": "Hybrid",
+      "startDate": "2022-08",
+      "endDate": null
+    },
+    {
+      "company": "Brightwave Software",
+      "jobTitle": "Product Designer",
+      "jobDescription": [
+        "Designed onboarding and analytics dashboards for a B2B marketing platform used by 4,000+ SMEs.",
+        "Ran 40+ moderated usability sessions; findings drove a navigation overhaul that improved task success by 32%."
+      ],
+      "engagementType": "Contract",
+      "workMode": "Remote",
+      "startDate": "2020-03",
+      "endDate": "2022-07"
+    },
+    {
+      "company": "Self-employed",
+      "jobTitle": "UX Designer",
+      "jobDescription": [
+        "Delivered UX and UI for 14 clients across fintech, retail and nonprofit sectors, from discovery to developer handoff.",
+        "Built a reusable Figma starter kit that cut average project kick-off time by roughly a week."
+      ],
+      "engagementType": "Freelance",
+      "workMode": "",
+      "startDate": "2018-01",
+      "endDate": "2021-12"
+    },
+    {
+      "company": "Pixelforge Studio",
+      "jobTitle": "Junior Visual Designer",
+      "jobDescription": [
+        "Produced brand identities, campaign assets and responsive web layouts for regional clients."
+      ],
+      "engagementType": "Full-time",
+      "workMode": "On-site",
+      "startDate": "2016-09",
+      "endDate": "2017-12"
+    },
+    {
+      "company": "Pixelforge Studio",
+      "jobTitle": "Design Intern",
+      "jobDescription": [
+        "Supported senior designers on pitch decks and social media creative."
+      ],
+      "engagementType": "Internship",
+      "workMode": "",
+      "startDate": "2016",
+      "endDate": "2016"
+    }
+  ],
+  "projects": [
+    {
+      "name": "CareFlow Patient Portal Redesign",
+      "role": "Lead Designer",
+      "description": "End-to-end redesign of a hospital patient portal: research, IA, prototypes and a WCAG 2.2 AA-compliant component library. Reduced portal-related calls by 18%.",
+      "startDate": "2023-01",
+      "endDate": "2023-11",
+      "url": "tomasduarte.example.com/careflow",
+      "toolsAndSkills": ["Figma", "Maze", "Miro", "Storybook"],
+      "team": ["Priya Nair (Product Manager)", "Daniel Osei (Engineering Lead)"]
+    },
+    {
+      "name": "Kora – Personal Budgeting App",
+      "role": "Founder & Designer",
+      "description": "Solo side project: a budgeting app for freelancers, taken from concept to a working prototype and 600-user beta.",
+      "startDate": "2021",
+      "endDate": "2022",
+      "url": "",
+      "toolsAndSkills": ["Figma", "Framer", "Principle"],
+      "team": []
+    },
+    {
+      "name": "Tessera Design System (open source)",
+      "role": "Maintainer",
+      "description": "Open-source, accessible React component library and Figma kit used by 30+ small teams.",
+      "startDate": "2022-03",
+      "endDate": null,
+      "url": "github.com/tomasduarte/tessera",
+      "toolsAndSkills": ["React", "TypeScript", "Figma", "Storybook"],
+      "team": ["Community contributors"]
+    }
+  ],
+  "educationalRecords": [
+    {
+      "qualificationType": "PGCert",
+      "field": "Interaction Design",
+      "institution": "OCAD University",
+      "institutionLocation": "Toronto, ON, Canada",
+      "startDate": "2018",
+      "endDate": "2019"
+    },
+    {
+      "qualificationType": "BDes",
+      "field": "Communication Design",
+      "institution": "University of Porto, Faculty of Fine Arts",
+      "institutionLocation": "Porto, Portugal",
+      "startDate": "2012",
+      "endDate": "2016"
+    }
+  ],
+  "credentials": [
+    {
+      "name": "NN/g UX Certification",
+      "issuer": "Nielsen Norman Group",
+      "credentialId": "55012-UXC",
+      "issueDate": "2021-06",
+      "expiryDate": "2027-06"
+    },
+    {
+      "name": "Certified Scrum Product Owner (CSPO)",
+      "issuer": "Scrum Alliance",
+      "credentialId": "",
+      "issueDate": "2023",
+      "expiryDate": null
+    },
+    {
+      "name": "Google UX Design Professional Certificate",
+      "issuer": "Coursera",
+      "credentialId": "GUX-8841-ZQ",
+      "issueDate": "2019-10",
+      "expiryDate": null
+    }
+  ],
+  "socials": {
+    "linkedIn": "linkedin.com/in/tomas-f-duarte",
+    "github": "",
+    "dribbble": "https://dribbble.com/tomasduarte",
+    "instagram": "",
+    "behance": "https://www.behance.net/tomasduarte",
+    "other": "https://tomasduarte.example.com"
+  }
+}

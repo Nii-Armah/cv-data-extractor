@@ -1,0 +1,167 @@
+{
+  "bio": "Hi! I'm a motion designer and animation director who loves turning music, culture and messy ideas into moving image. Seven years in, I've made title sequences, music videos and brand films for studios and clients across West Africa and Europe. I'm happiest when a brief is weird and the deadline is real.",
+  "skills": [
+    "After Effects",
+    "Illustrator",
+    "Storyboarding",
+    "Cinema 4D",
+    "Character animation",
+    "Blender",
+    "DaVinci Resolve",
+    "Sound design (basics)",
+    "Procreate",
+    "Premiere Pro",
+    "Figma",
+    "Notion"
+  ],
+  "workExperiences": [
+    {
+      "company": "Studio Kiln",
+      "jobTitle": "Senior Motion Designer",
+      "jobDescription": [
+        "Art-direct and animate title sequences, explainers and broadcast promos for a 14-person studio.",
+        "Built the studio's After Effects template system, cutting turnaround on social cut-downs by about 40%.",
+        "Mentor 2 junior animators and run the weekly crit."
+      ],
+      "engagementType": "Full-time",
+      "workMode": "Hybrid",
+      "startDate": "2022",
+      "endDate": null
+    },
+    {
+      "company": "Self-employed",
+      "jobTitle": "Freelance Motion Designer & Director",
+      "jobDescription": [
+        "Delivered 30+ projects for brands, labels and agencies, including Zest Telecom, Kora Beverages and two Afrobeats record labels.",
+        "Directed and animated 'Sauti', a 6-part music video series that reached 4.2M views."
+      ],
+      "engagementType": "Freelance",
+      "workMode": "Remote",
+      "startDate": "2019",
+      "endDate": "2022"
+    },
+    {
+      "company": "Cowbell Pictures",
+      "jobTitle": "Junior Animator",
+      "jobDescription": [
+        "2D character animation and clean-up on a 26-episode children's series.",
+        "Created storyboards and animatics for pitches."
+      ],
+      "engagementType": "Full-time",
+      "workMode": "",
+      "startDate": "2017-07",
+      "endDate": "2018-12"
+    },
+    {
+      "company": "Cowbell Pictures",
+      "jobTitle": "Studio Intern",
+      "jobDescription": [
+        "Rotoscoping, asset prep and coffee. Mostly rotoscoping."
+      ],
+      "engagementType": "Internship",
+      "workMode": "",
+      "startDate": "2016",
+      "endDate": "2016"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Afrobeats Now - Title Sequence",
+      "role": "Director & Lead Animator",
+      "description": "A 45-second broadcast title sequence blending hand-drawn texture with 3D type for a weekly music show.",
+      "startDate": "2023",
+      "endDate": "2023",
+      "url": "vimeo.com/zainabob/afrobeatsnow",
+      "toolsAndSkills": [
+        "After Effects",
+        "Cinema 4D",
+        "Illustrator"
+      ],
+      "team": [
+        "Tunde Bakare (Producer)",
+        "Ife Cole (Sound)"
+      ]
+    },
+    {
+      "name": "Moonlight Market (short film)",
+      "role": "Director",
+      "description": "A 6-minute 2D animated short about a night market where memories are sold. Selected for 5 festivals.",
+      "startDate": "2021",
+      "endDate": "2022",
+      "url": "https://vimeo.com/zainabob/moonlight",
+      "toolsAndSkills": [
+        "Toon Boom Harmony",
+        "After Effects",
+        "Procreate"
+      ],
+      "team": [
+        "Ife Cole (Composer)",
+        "Amaka Eze (Co-writer)",
+        "Dayo Alli (Colourist)"
+      ]
+    },
+    {
+      "name": "Sauti - Music Video Series",
+      "role": "Director & Animator",
+      "description": "Six animated music videos for emerging Lagos artists, produced remotely on a shoestring.",
+      "startDate": "2020",
+      "endDate": "2021",
+      "url": "",
+      "toolsAndSkills": [
+        "After Effects",
+        "Blender",
+        "Illustrator"
+      ],
+      "team": []
+    }
+  ],
+  "educationalRecords": [
+    {
+      "qualificationType": "BA",
+      "field": "Creative Arts (Animation)",
+      "institution": "Pan-Atlantic University",
+      "institutionLocation": "Lagos, Nigeria",
+      "startDate": "2013",
+      "endDate": "2017"
+    },
+    {
+      "qualificationType": "Certificate",
+      "field": "Animation Bootcamp",
+      "institution": "School of Motion",
+      "institutionLocation": "Online",
+      "startDate": "2019",
+      "endDate": "2019"
+    }
+  ],
+  "credentials": [
+    {
+      "name": "Adobe Certified Professional: Visual Design",
+      "issuer": "Adobe",
+      "credentialId": "ACP-VID-7721904",
+      "issueDate": "2022-01",
+      "expiryDate": null
+    },
+    {
+      "name": "Maxon Cinema 4D Certified Artist",
+      "issuer": "Maxon",
+      "credentialId": "",
+      "issueDate": "2021",
+      "expiryDate": null
+    },
+    {
+      "name": "DaVinci Resolve Certified Trainer",
+      "issuer": "Blackmagic Design",
+      "credentialId": "BMD-DRT-55810",
+      "issueDate": "2023-09",
+      "expiryDate": "2026-09"
+    }
+  ],
+  "socials": {
+    "linkedIn": "",
+    "github": "",
+    "dribbble": "https://dribbble.com/zainab-in-motion",
+    "instagram": "@zainab.in.motion",
+    "behance": "https://www.behance.net/zainabob",
+    "other": "vimeo.com/zainabob"
+  }
+}
