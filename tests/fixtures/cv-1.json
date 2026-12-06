@@ -1,0 +1,79 @@
+{
+  "bio": "Procurement and supply chain leader with 13+ years across freight & logistics, FMCG and industrial distribution. Led a team of 11 buyers and category specialists managing €86M annual spend; delivered €7.4M cumulative savings and reduced supplier base by 31% without service degradation. Known for pragmatic negotiation, data-driven category strategy and building resilient multi-sourcing models across the Benelux and DACH regions.",
+
+  "skills": [
+    "Strategic sourcing",
+    "Supplier negotiation",
+    "Demand planning",
+    "Contract law (basic)",
+    "Category management Advanced",
+    "Risk management"
+  ],
+
+  "workExperiences": [
+    {
+      "company": "avenbridge Logistics B.V.",
+      "jobTitle": "Head of Procurement",
+      "jobDescription": [
+        "Own the indirect and direct sourcing strategy for fleet, fuel, warehousing and IT categories (€86M p.a.).",
+        "Rebuilt the tender process on Coupa, cutting average cycle time from 74 to 41 days and lifting spend under management from 58% to 83%.",
+        "Negotiated a 5-year framework agreement for electric yard tractors that lowered total cost of ownership by 14% and secured priority delivery slots during the 2023 chip shortage.",
+        "Manage a team of 11 (4 senior buyers, 5 buyers, 2 analysts); introduced quarterly supplier scorecards covering cost, quality, delivery and ESG performance."
+      ],
+      "engagementType": null,
+      "workMode": null,
+      "startDate": "2022-03",
+      "endDate": ""
+    },
+
+    {
+      "company": "avenbridge Logistics B.V.",
+      "jobTitle": "Senior Procurement Manager",
+      "jobDescription": [
+        "Led the consolidation of 340 transport subcontractors to 215 preferred partners, saving €2.1M annually.",
+        "Implemented SAP SRM contract repository across 6 depots."
+      ],
+      "engagementType": null,
+      "workMode": null,
+      "startDate": "2020-01",
+      "endDate": "2022-02"
+    },
+
+    {
+      "company": "Norland Foods Group NV",
+      "jobTitle": "Supply Planner",
+      "jobDescription": [
+        "Produced rolling 18-month demand and supply plans for 140 SKUs across 3 plants with forecast accuracy improving from 71% to 86%.",
+        "Introduced safety stock optimisation model in Excel/VBA, reducing finished-goods inventory by €1.3M.",
+        "Coordinated S&OP meetings with Sales, Finance and Production."
+      ],
+      "engagementType": null,
+      "workMode": null,
+      "startDate": "2016-09",
+      "endDate": "2019-12"
+    },
+
+    {
+      "company": "Self-employed",
+      "jobTitle": "Freelance Procurement Consultant",
+      "jobDescription": "Advised three SMEs on vendor selection and RFP design; one engagement led to a 22% reduction in packaging costs.",
+      "engagementType": null,
+      "workMode": null,
+      "startDate": "2018-06",
+      "endDate": "2019-08"
+    },
+
+    {
+      "company": "Delmare Industrial Supplies NV",
+      "jobTitle": "Junior Buyer",
+      "jobDescription": [
+        "Purchased MRO and fasteners (€9M spend) from 60+ European suppliers; managed PO lifecycle in SAP ECC.",
+        "Won internal 'Rising Star' award 2014 for resolving a 6-week backlog of open purchase orders."
+      ],
+      "engagementType": null,
+      "workMode": null,
+      "startDate": "2013-08",
+      "endDate": "2015-12"
+    }
+  ]
+}

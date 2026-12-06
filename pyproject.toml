@@ -7,7 +7,9 @@ authors = [
     { name = "Nii-Armah", email = "stanleyniiarmah7@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "pypdf>=7.2.0",
+]
 
 [project.scripts]
 cv-data-extractor = "cv_data_extractor:main"
