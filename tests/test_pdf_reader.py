@@ -47,4 +47,4 @@ class TestPdfReader:
                 for description in experience.get('jobDescription'):
                     assert normalize_text(description) in cv_content
             else:
-                assert normalize_text(experience.get('jobDescription')) in cv_content
+                assert normalize_text(str(experience.get('jobDescription'))) in cv_content
