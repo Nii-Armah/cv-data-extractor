@@ -20,7 +20,7 @@ An intelligent system for extracting structured data from CVs.
 Clone the repository and install dependencies into the local environment using `uv`:
 
 ```powershell
-git clone [https://github.com/Nii-Armah/cv-data-extractor.git](https://github.com/Nii-Armah/cv-data-extractor.git)
+git clone https://github.com/Nii-Armah/cv-data-extractor.git
 cd cv-data-extractor
 uv sync --locked --dev
 ```
