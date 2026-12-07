@@ -1,11 +1,12 @@
-from cv_data_extractor.types import CVData
-from cv_data_extractor.utils import read_pdf_file
-from .utils import normalize_text
-
 import json
 from pathlib import Path
+
 import pytest
 
+from cv_data_extractor.types import CVData
+from cv_data_extractor.utils import read_pdf_file
+
+from .utils import normalize_text
 
 DATA_DIR = Path(__file__).parent / 'fixtures'
 PDF_DATA = [
@@ -20,7 +21,7 @@ def data(request) -> tuple[str, CVData]:
     pdf_file_path, json_file_path = request.param
     content = read_pdf_file(pdf_file_path)
 
-    with open(json_file_path, 'r', encoding='utf-8') as f:
+    with open(json_file_path, encoding='utf-8') as f:
         return normalize_text(content), json.load(f)
 
 
