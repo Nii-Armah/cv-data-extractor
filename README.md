@@ -11,9 +11,10 @@ An intelligent system for extracting structured data from CVs.
 
 ## Project Layout
 
-- `src/cv_data_extractor/` — package source (`__init__.py`, `main.py`, `utils.py`)
+- `src/cv_data_extractor/` — package source (`__init__.py`, `main.py`, `utils.py`, `client.py`, `types.py`)
 - `tests/fixtures/` — sample CV test files
 - `.github/workflows/ci.yml` — automated lint, format, type, and test checks
+- `.env.example` - Environment setup template
 
 ## Development Setup
 
@@ -49,3 +50,9 @@ To run all configured hooks across the repository on demand:
 ```powershell
 uv run pre-commit run --all-files
 ```
+
+## Roadmap & Future Improvements
+- [ ] Refactor LM call interface: Evolve it 
+- [ ] **Add mocked unittests for LM interface:** Validates happy and sad path handling by surrounding code (rate limits, malformed JSON etc.)
+- [ ] **Add record-and-replay integration tests:** 
+- [ ] **Live Evaluation Pipeline:** Add a gated smoke-test suite to validate prompt quality against the live API.
